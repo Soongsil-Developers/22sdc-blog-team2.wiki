@@ -5,10 +5,6 @@
 4. TodoListItem: 각 일정에 대한 정보를 보여줌
 5. App.js: 일정 항목 상태를 관리함
 
-## 1. TodoTemplate
-- 화면을 가운데 정렬해줌
-
-## 2. TodoInsert
 ### 일정 삽입 기능
 - TodoInsert 컴포넌트에서 인풋 상태를 관리하고, App 컴포넌트에서는 todos 배열에 onInsert(새로운 객체를 추가하는 함수)를 만듦
 - useState를 사용하여 value라는 상태를 정의하고 관리함
@@ -21,7 +17,6 @@
 - TodoInsert 컴포넌트에서 onSubmit 함수를 정의하여 value 값을 호출함
 - submit 이벤트는 브라우저에서 새로고침을 발생하기 때문에, e.preventDefault()를 사용하여 이를 방지함
  
-## 3. TodoList, TodoListItem
 ### 체크박스 기능
 - TodoList 컴포넌트에서 map()을 사용하여 todos 배열 내의 배열 todo를 TodoListItem 컴포넌트에 전달
 > - map(): 배열 내의 모든 요소에 주어진 함수를 호출한 결과를 모아 새로운 배열을 반환     
@@ -38,7 +33,6 @@
 - App 컴포넌트에서 onToggle 함수를 정의하여 map()로 새로운 객체를 만듦(... 연산자를 사용하여 불변성을 유지함)
 - TodoList 컴포넌트에서 onToggle 함수를 호출하고, TodoListItem 컴포넌트에서 버튼을 누르면 함수를 호출하는 이벤트를 만듦
 
-
-## 4. App.js
+### Todos 배열
 - useState를 사용하여 todos라는 상태를 정의하고, props로 TodoList에 전달
 > todos 배열 안에는 고유id, 내용, 완료여부를 알려줌
