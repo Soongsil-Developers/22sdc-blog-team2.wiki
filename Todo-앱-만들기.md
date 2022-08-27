@@ -14,6 +14,7 @@
 ## 3. TodoList
 - 체크박스 추가
 - 내장 함수 map을 사용하여 TodoListItem으로 이루어진 배열을 변환하여 렌더링함
+> map(): 배열 내의 모든 요소에 주어진 함수를 호출한 결과를 모아 새로운 배열을 반환
 > map()으로 컴포넌트 배열 만들기
 > ``
 [map](https://lktprogrammer.tistory.com/121)
