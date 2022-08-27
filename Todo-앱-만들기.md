@@ -1,0 +1,25 @@
+## 컴포넌트 구성
+1. TodoTemplate: 일정 관리 기능들의 전체적인 틀을 잡아줌
+2. TodoInsert: 새로운 일정을 추가함
+3. TodoList: 각 일정 목록을 보여줌
+4. TodoListItem: 각 일정에 대한 정보를 보여줌
+5. App.js: 일정 항목 상태를 관리함
+
+## 1. TodoTemplate
+- 화면을 가운데 정렬해줌
+
+## 2. TodoInsert
+- 
+
+## 3. TodoList
+- 체크박스 추가
+- 내장 함수 map을 사용하여 TodoListItem으로 이루어진 배열을 변환하여 렌더링함
+> map()으로 컴포넌트 배열 만들기
+> ``
+
+## 4. TodoListItem
+- 
+
+## 5. App.js
+- useState를 사용하여 todos라는 상태를 정의하고, props로 TodoList에 전달
+> todos 배열 안에는 고유id, 내용, 완료여부를 알려줌
