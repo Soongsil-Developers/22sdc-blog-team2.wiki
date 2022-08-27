@@ -30,6 +30,14 @@
 - TodoListItem 컴포넌트에서 배열 todo를 받아, checked와 text를 렌더링함
 - 삼항연산자를 사용하여 checked의 값(true,false)에 따라 UI를 다르게 적용함(classnames 모듈 사용)
 
+### 일정 삭제 기능
+- App 컴포넌트에서 onRemove 함수를 정의하여 filter()로 id를 받아와서 같은 id를 가진 항목을 todos 배열에서 지움
+- TodoList 컴포넌트에서 onRemove 함수를 호출하고, TodoListItem 컴포넌트에서 버튼을 누르면 함수를 호출하는 이벤트를 만듦
+
+### 일정 수정 기능
+- App 컴포넌트에서 onToggle 함수를 정의하여 map()로 새로운 객체를 만듦(... 연산자를 사용하여 불변성을 유지함)
+- TodoList 컴포넌트에서 onToggle 함수를 호출하고, TodoListItem 컴포넌트에서 버튼을 누르면 함수를 호출하는 이벤트를 만듦
+
 
 ## 4. App.js
 - useState를 사용하여 todos라는 상태를 정의하고, props로 TodoList에 전달
