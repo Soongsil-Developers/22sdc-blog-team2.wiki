@@ -9,7 +9,10 @@
 - 화면을 가운데 정렬해줌
 
 ## 2. TodoInsert
-- 
+### 일정 삽입 기능
+- TodoInsert 컴포넌트에서 인풋 상태를 관리하고, App 컴포넌트에서는 todos 배열에 onInsert(새로운 객체를 추가하는 함수)를 만듦
+- useState를 사용하여 value라는 상태를 정의하고 관리함
+- onChange 함수를 정의하여 인풋 상태(e.target.value)를 받아서 변경함
 
 ## 3. TodoList, TodoListItem
 ### 체크박스 기능
