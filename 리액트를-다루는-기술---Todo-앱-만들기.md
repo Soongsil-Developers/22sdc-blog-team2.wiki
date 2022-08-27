@@ -1,3 +1,7 @@
+## Todo 앱 예시
+![image](https://user-images.githubusercontent.com/70834044/187013992-1097a4a2-696d-4a13-8a58-95d8ea0df2a7.png)
+
+
 ## 컴포넌트 구성
 1. TodoTemplate: 일정 관리 기능들의 전체적인 틀을 잡아줌
 2. TodoInsert: 새로운 일정을 추가함
