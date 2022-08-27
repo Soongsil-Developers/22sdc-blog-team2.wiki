@@ -11,17 +11,16 @@
 ## 2. TodoInsert
 - 
 
-## 3. TodoList
-- 체크박스 추가
+## 3. TodoList, TodoListItem
+### 체크박스 기능
 - 내장 함수 map을 사용하여 TodoListItem으로 이루어진 배열을 변환하여 렌더링함
-> map(): 배열 내의 모든 요소에 주어진 함수를 호출한 결과를 모아 새로운 배열을 반환     
+> - map(): 배열 내의 모든 요소에 주어진 함수를 호출한 결과를 모아 새로운 배열을 반환     
 > [map](https://velog.io/@pongdang/React%EC%97%90%EC%84%9C-%EB%B0%B0%EC%97%B4-%EB%82%B4%EC%9E%A5%ED%95%A8%EC%88%98-map-%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0)      
-> map()으로 컴포넌트 배열 만들기
-> 
+> - map()을 사용하여 todos 배열 내의 배열 todo를 TodoListItem에 전달
+> - 배열 todo를 받아, checked와 text를 렌더링함
+> - 삼항연산자를 사용하여 checked의 값(true,false)에 따라 UI를 다르게 적용함(classnames 모듈 사용)
 
-## 4. TodoListItem
-- 
 
-## 5. App.js
+## 4. App.js
 - useState를 사용하여 todos라는 상태를 정의하고, props로 TodoList에 전달
 > todos 배열 안에는 고유id, 내용, 완료여부를 알려줌
